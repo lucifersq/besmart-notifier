@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>BeSmart Notifier</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <div class="logo">B</div>
+    <div>
+      <div class="header-title">BeSmart Notifier</div>
+      <div class="header-sub">UNY Deadline Tracker</div>
+    </div>
+  </div>
+  <button class="sync-btn" id="syncBtn">Cek Sekarang</button>
+</div>
+
+<div class="status-bar">
+  <span class="last-check" id="lastCheck">Belum pernah cek</span>
+  <div class="dot" id="statusDot"></div>
+</div>
+
+<div class="content" id="content">
+  <div class="empty">
+    <div class="empty-icon">?</div>
+    <div class="empty-text">Buka BeSmart lalu klik "Cek Sekarang"<br>untuk memuat tugas-tugasmu</div>
+  </div>
+</div>
+
+<div class="footer">
+  <button class="open-besmart" id="openBesmart">Buka BeSmart</button>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
